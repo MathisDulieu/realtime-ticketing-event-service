@@ -1,6 +1,6 @@
 package com.mathisdulieu.ticketing.event;
 
-import com.mathisdulieu.ticketing.event.utils.UuidService;
+import com.mathisdulieu.ticketing.library.core.utils.UuidService;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.mockito.InOrder;

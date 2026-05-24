@@ -1,6 +1,6 @@
 package com.mathisdulieu.ticketing.event;
 
-import com.mathisdulieu.ticketing.event.utils.UuidService;
+import com.mathisdulieu.ticketing.library.core.utils.UuidService;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.stereotype.Service;
